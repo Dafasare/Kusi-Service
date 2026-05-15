@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kusi Transport Service</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ── NAVIGATION ── -->
+    <nav>
+      <div class="logo">Kusi <span>Transport</span> Service</div>
+      <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Toggle menu">
+        ☰
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#services" onclick="closeMenu()">Services</a>
+        <a href="#how" onclick="closeMenu()">How it works</a>
+        <a href="#booking" class="nav-cta" onclick="closeMenu()">Book now</a>
+      </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="hero-label"
+          >Trusted Moving Service · Hamburg, Germany</span
+        >
+        <h1>Move your home <em>safely</em> &amp; on time</h1>
+        <p class="hero-desc">
+          Relocating? Let us handle the heavy lifting. Kusi Transport Service
+          moves your belongings from your old home to your new one — quickly,
+          carefully, and at a great price.
+        </p>
+        <a href="#booking" class="hero-cta">📦 Book a move</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="truck.jpg"
+          alt="Moving truck with furniture"
+        />
+      </div>
+    </section>
+
+    <!-- ── SERVICES ── -->
+    <section class="services" id="services">
+      <span class="section-tag">What we offer</span>
+      <h2 class="section-title">Moving services built for you</h2>
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>🏠 Home Relocation</h3>
+          <p>
+            Moving apartments or houses? We carefully transport all your
+            furniture and personal belongings to your new home.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>📦 Packing Support</h3>
+          <p>
+            Need help packing? Our team brings materials and ensures everything
+            is safely packed before the move.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <h3>🛡️ Safe &amp; Insured</h3>
+          <p>
+            Your items are in good hands. We handle every item with care and
+            take full responsibility during transit.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── HOW IT WORKS ── -->
+    <section class="how" id="how">
+      <span class="section-tag">Simple process</span>
+      <h2 class="section-title">How it works</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Fill the form</h4>
+          <p>
+            Enter your pickup and drop-off addresses, moving date, and contact
+            details.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Get confirmation</h4>
+          <p>
+            We send your booking confirmation directly to your WhatsApp number.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>We arrive</h4>
+          <p>
+            Our team shows up on your chosen date ready to load and transport
+            your belongings.
+          </p>
+        </div>
+
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>Move complete!</h4>
+          <p>
+            We deliver everything safely to your new address. You relax and
+            settle in.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── BOOKING FORM ── -->
+    <section class="booking" id="booking">
+      <div class="booking-inner">
+        <span class="section-tag">Book a move</span>
+        <h2 class="section-title">Let's get you moving</h2>
+        <p class="form-subtitle">
+          Fill in the details below and we'll send your booking confirmation on
+          WhatsApp.
+        </p>
+
+        <div class="form-card">
+          <div class="form-grid" id="bookingForm">
+            <div class="form-group">
+              <label for="clientName">Full Name *</label>
+              <input
+                type="text"
+                id="clientName"
+                placeholder="e.g. Kwame Mensah"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="whatsappNum">WhatsApp Number *</label>
+              <input
+                type="tel"
+                id="whatsappNum"
+                placeholder="e.g. +233 24 000 0000"
+                required
+              />
+            </div>
+
+            <div class="form-group full">
+              <label for="pickupAddr">Pickup Address (Current Home) *</label>
+              <input
+                type="text"
+                id="pickupAddr"
+                placeholder="Street, area, city"
+                required
+              />
+            </div>
+
+            <div class="form-group full">
+              <label for="dropoffAddr">Drop-off Address (New Home) *</label>
+              <input
+                type="text"
+                id="dropoffAddr"
+                placeholder="Street, area, city"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="moveDate">Moving Date *</label>
+              <input type="date" id="moveDate" required />
+            </div>
+
+            <div class="form-group">
+              <label for="moveTime">Preferred Time</label>
+              <select id="moveTime">
+                <option value="">Select a time</option>
+                <option>Morning (6AM – 10AM)</option>
+                <option>Midday (10AM – 2PM)</option>
+                <option>Afternoon (2PM – 6PM)</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="itemsDesc">What are you moving? (Optional)</label>
+              <textarea
+                id="itemsDesc"
+                placeholder="e.g. 2-bedroom furniture, fridge, boxes..."
+              ></textarea>
+            </div>
+          </div>
+
+          <button class="submit-btn" onclick="handleBooking()">
+            📲 Send Booking via WhatsApp
+          </button>
+
+          <div class="whatsapp-note">
+            <div class="wa-dot"></div>
+            <span>Your booking details will be sent to Kusi Transport Service on
+            WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+      <div>
+        <div class="logo">Kusi <span>Transport</span> Service</div>
+        <p>© 2025 Kusi Transport Service. All rights reserved.</p>
+        <p>📍 Hamburg, Germany</p>
+      </div>
+      <div class="footer-contacts">
+        <a href="mailto:kusi1.sarfo@gmail.com" class="wa-footer">
+          ✉️ kusi1.sarfo@gmail.com
+        </a>
+        <a
+          href="https://wa.me/233592718009"
+          class="wa-footer"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          💬 Chat on WhatsApp
+        </a>
+      </div>
+    </footer>
+
+    <!-- ── SUCCESS POPUP ── -->
+    <div class="success-overlay" id="successOverlay">
+      <div class="success-box">
+        <div style="font-size: 3rem; margin-bottom: 0.5rem;">🎉</div>
+        <h3>Booking submitted!</h3>
+        <p id="successMsg">
+          Your details are ready to send. Tap the button below to open WhatsApp
+          and confirm your move with Kusi Transport Service.
+        </p>
+        <a
+          id="waLink"
+          href="https://wa.me/233592718009"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="wa-btn"
+        >
+          💬 Open WhatsApp to confirm
+        </a>
+        <button class="close-btn" onclick="closeSuccess()">Close</button>
+      </div>
+    </div>
+
+    <script>
+      // Mobile Menu Toggle
+      function toggleMenu() {
+        const navLinks = document.getElementById('navLinks');
+        navLinks.classList.toggle('active');
+      }
+
+      function closeMenu() {
+        const navLinks = document.getElementById('navLinks');
+        navLinks.classList.remove('active');
+      }
+
+      // Close menu when clicking outside
+      document.addEventListener('click', function(event) {
+        const nav = document.querySelector('nav');
+        const navLinks = document.getElementById('navLinks');
+        const menuBtn = document.querySelector('.mobile-menu-btn');
+        
+        if (!nav.contains(event.target) && navLinks.classList.contains('active')) {
+          closeMenu();
+        }
+      });
+
+      // Close menu on window resize to desktop
+      window.addEventListener('resize', function() {
+        if (window.innerWidth > 768) {
+          closeMenu();
+        }
+      });
+
+      // Set minimum date to today
+      const dateInput = document.getElementById("moveDate");
+      const today = new Date().toISOString().split("T")[0];
+      dateInput.setAttribute("min", today);
+
+      function handleBooking() {
+        const name = document.getElementById("clientName").value.trim();
+        const phone = document.getElementById("whatsappNum").value.trim();
+        const pickup = document.getElementById("pickupAddr").value.trim();
+        const dropoff = document.getElementById("dropoffAddr").value.trim();
+        const date = document.getElementById("moveDate").value;
+        const time = document.getElementById("moveTime").value;
+        const items = document.getElementById("itemsDesc").value.trim();
+
+        if (!name || !phone || !pickup || !dropoff || !date) {
+          alert("Please fill in all required fields (marked with *)");
+          return;
+        }
+
+        const formattedDate = new Date(date).toLocaleDateString("en-GB", {
+          weekday: "long",
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+        });
+
+        const message = [
+          "🚛 *New Booking – Kusi Transport Service*",
+          "",
+          "👤 *Client Name:* " + name,
+          "📱 *Client WhatsApp:* " + phone,
+          "",
+          "📍 *Pickup Address:* " + pickup,
+          "🏠 *Drop-off Address:* " + dropoff,
+          "",
+          "📅 *Moving Date:* " + formattedDate,
+          time ? "⏰ *Preferred Time:* " + time : "",
+          items ? "📦 *Items:* " + items : "",
+          "",
+          "_Sent from Kusi Transport Service website_",
+        ]
+          .filter(function (line) {
+            return line !== "";
+          })
+          .join("\n");
+
+        // wa.me/message/ links don't support pre-filled text,
+        // so we send directly to the business phone number instead
+        const businessPhone = "4915213129358"; // Kusi Transport number
+        const waURL =
+          "https://wa.me/" +
+          businessPhone +
+          "?text=" +
+          encodeURIComponent(message);
+
+        window.open(waURL, "_blank");
+        document.getElementById("successOverlay").classList.add("active");
+      }
+
+      function closeSuccess() {
+        document.getElementById("successOverlay").classList.remove("active");
+      }
+
+      document
+        .getElementById("successOverlay")
+        .addEventListener("click", function (e) {
+          if (e.target === this) closeSuccess();
+        });
+
+      // Smooth scroll behavior for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
